@@ -1,10 +1,18 @@
 # FabSignal
 
+**[Open the interactive dashboard](https://fabsignal.samir-bayramzada.chatgpt.site)** · [Download the offline app (ZIP)](https://raw.githubusercontent.com/smrb900/FabSignal/main/web/FabSignal.zip) · [Download the full source](https://github.com/smrb900/FabSignal/archive/refs/heads/main.zip)
+
 FabSignal is a Python and Streamlit dashboard for semiconductor process monitoring, failure screening and wafer experiments. It combines historical UCI SECOM analysis, simulated incident review and a separate copper deposition experiment planner.
 
 [Run locally](#run-locally) · [Screening case study](experiments/CASE_STUDY.md) · [Validation](VALIDATION.md) · [Alarm logic](ALARMS.md)
 
 ![Dashboard showing test outcomes and temporal changes in failure rate](reports/overview.png)
+
+## Try FabSignal in a browser
+
+Open the dashboard or unzip the offline download and open **FabSignal.html**. Neither requires installation or an account. In **Screening**, adjust a cutoff to compare missed failures and false positives. Open a signal to inspect its control chart. In **DOE planner**, choose **Try synthetic values** to see a worked example. Export your entries before refreshing or closing the tab.
+
+The portable edition uses fixed historical scores and runs calculations on the device. The [Python application](#run-locally) adds model training, the timed replay, persistent incident history, versioned wafer studies and report generation. The localhost links below refer to that application. See [browser build instructions](web/README.md).
 
 ## DOE planner · hypothetical copper deposition
 
