@@ -1,0 +1,3 @@
+Design,Changes,Stabilization min,Cycle min,USD per hour,Budget USD,Buffer %,Round to hour,Block order,Seed,Base hours,Time buffer (h),Reserved hours,Base cost (USD),Reserved cost (USD),Budget remaining (USD)
+Sequential,4,120,20,600,5000,10,True,,,7,0.7,8,4200,4800,200
+Randomized blocks,13,390,20,600,5000,10,True,Workshop example,,11.5,1.15,13,6900,7800,-2800

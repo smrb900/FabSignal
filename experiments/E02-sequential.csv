@@ -1,0 +1,16 @@
+Design,Run,Period,Wafer,Temperature °C,Replicate,Change,Stabilization min,Cycle min,Finish min,Rate USD per hour,Cost USD,Seed,Order
+Sequential,1,1,W01,350,1,False,0,,,,,,Ascending
+Sequential,2,1,W02,350,2,False,0,,,,,,Ascending
+Sequential,3,1,W03,350,3,False,0,,,,,,Ascending
+Sequential,4,1,W04,362.5,1,True,30,,,,,,Ascending
+Sequential,5,1,W05,362.5,2,False,0,,,,,,Ascending
+Sequential,6,2,W06,362.5,3,False,0,,,,,,Ascending
+Sequential,7,2,W07,375,1,True,30,,,,,,Ascending
+Sequential,8,2,W08,375,2,False,0,,,,,,Ascending
+Sequential,9,2,W09,375,3,False,0,,,,,,Ascending
+Sequential,10,2,W10,387.5,1,True,30,,,,,,Ascending
+Sequential,11,3,W11,387.5,2,False,0,,,,,,Ascending
+Sequential,12,3,W12,387.5,3,False,0,,,,,,Ascending
+Sequential,13,3,W13,400,1,True,30,,,,,,Ascending
+Sequential,14,3,W14,400,2,False,0,,,,,,Ascending
+Sequential,15,3,W15,400,3,False,0,,,,,,Ascending

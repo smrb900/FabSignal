@@ -1,0 +1,11 @@
+,0
+Baseline cutoff,-0.950181341688134
+Pruned cutoff,-0.8392840490613114
+Offset,0.0
+Calibration intercept,-3.301869391695638
+Calibration slope,0.021056325589865182
+Miss cost,20.0
+Development budget,0.8
+Virtual limit,0.5560505551581485
+Q limit,236.31685381637257
+T2 limit,478.60358297835387

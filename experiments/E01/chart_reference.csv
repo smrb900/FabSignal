@@ -1,0 +1,2 @@
+Method,Cutoff,AP,Precision,Recall,TP,FP,FN,TN,Alerts,FPR,MeetsFloor
+Fixed 3 sigma (strict),3.0000000000000004,0.0451155691936657,0.054140127388535034,1.0,17,297,0,0,314,1.0,True

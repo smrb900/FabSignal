@@ -1,0 +1,5 @@
+Scenario,Trials,Flags,Flag rate,Peak residual
+Normal,500,9,0.018,Thickness
+Pressure offset,500,500,1.0,Pressure
+Flow restriction,500,496,0.992,Flow
+Thermal drift,500,79,0.158,Heater

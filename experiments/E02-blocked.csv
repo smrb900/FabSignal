@@ -1,0 +1,16 @@
+Design,Run,Period,Wafer,Temperature °C,Replicate,Change,Stabilization min,Cycle min,Finish min,Rate USD per hour,Cost USD,Seed,Order
+Randomized blocks,1,1,W07,375,1,False,0,,,,,,Workshop example
+Randomized blocks,2,1,W01,350,1,True,30,,,,,,Workshop example
+Randomized blocks,3,1,W13,400,1,True,30,,,,,,Workshop example
+Randomized blocks,4,1,W04,362.5,1,True,30,,,,,,Workshop example
+Randomized blocks,5,1,W10,387.5,1,True,30,,,,,,Workshop example
+Randomized blocks,6,2,W14,400,2,True,30,,,,,,Workshop example
+Randomized blocks,7,2,W11,387.5,2,True,30,,,,,,Workshop example
+Randomized blocks,8,2,W02,350,2,True,30,,,,,,Workshop example
+Randomized blocks,9,2,W08,375,2,True,30,,,,,,Workshop example
+Randomized blocks,10,2,W05,362.5,2,True,30,,,,,,Workshop example
+Randomized blocks,11,3,W06,362.5,3,False,0,,,,,,Workshop example
+Randomized blocks,12,3,W15,400,3,True,30,,,,,,Workshop example
+Randomized blocks,13,3,W09,375,3,True,30,,,,,,Workshop example
+Randomized blocks,14,3,W12,387.5,3,True,30,,,,,,Workshop example
+Randomized blocks,15,3,W03,350,3,True,30,,,,,,Workshop example
